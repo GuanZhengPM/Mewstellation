@@ -1,0 +1,7 @@
+interface:
+  display_name: "Mewstellation · 喵星座"
+  short_description: "沿着你的 GitHub 收藏和关注，发现值得借鉴的开源项目"
+  icon_small: "./assets/cat.png"
+  icon_large: "./assets/cat.svg"
+  brand_color: "#F89943"
+  default_prompt: "用 $mewstellation 帮我发现近期值得借鉴的开源项目，说明发现路径，留两个位置给圈外项目。"

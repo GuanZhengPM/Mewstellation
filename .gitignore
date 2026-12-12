@@ -1,0 +1,63 @@
+# Python and local development
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Generated packages
+/build/
+/dist/
+*.zip
+
+# Private GitHub scans, cache databases and preference history
+.cache/
+.daily-v1/
+/mewstellation/
+scan-*/
+*.sqlite*
+*.db
+*.json.gz
+*.jsonl
+*.csv
+scan.json
+current.json
+pending.json
+recommendations.json
+changes.json
+daily_changes.json
+discovery.json
+discovery.md
+hot_snapshot.json
+outside.json
+outside.md
+peers.json
+semantic.json
+summary.md
+
+# Local reports and evaluation data
+/out/
+/outputs/
+/report/
+/reports/
+/state/
+/study/
+/observed/
+/observations/
+/work/
+stars-*.json
+frozen.json
+picks.json
+picks.md
+known.json
+metrics.json
+outcomes.json
+reconstruction.json
+evaluation.md
+
+# The evaluator's bundled instructions belong in the release.
+!skills/*/references/evaluation.md

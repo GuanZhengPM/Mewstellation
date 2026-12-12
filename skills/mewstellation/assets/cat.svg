@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" width="520" height="520" shape-rendering="crispEdges" role="img" aria-label="Mewstellation mascot">
+<title>Mewstellation mascot</title>
+<defs><linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#0e1130"/><stop offset=".28" stop-color="#252960"/><stop offset=".52" stop-color="#494583"/><stop offset=".66" stop-color="#986296"/><stop offset=".75" stop-color="#e88d8b"/><stop offset=".83" stop-color="#ffc17d"/><stop offset="1" stop-color="#fe985c"/></linearGradient><radialGradient id="glow"><stop stop-color="#ffd897" stop-opacity=".6"/><stop offset="1" stop-color="#f7a453" stop-opacity="0"/></radialGradient><radialGradient id="sun"><stop stop-color="#ffe097" stop-opacity=".75"/><stop offset="1" stop-color="#ffaa80" stop-opacity="0"/></radialGradient></defs><rect width="52" height="52" rx="11" fill="url(#sky)"/><g transform="translate(6 20) scale(0.75)"><path fill="#fff5d5" d="M-1 -2h2v1h1v2h-1v1h-2V1h-1v-2h1Z"/></g><g transform="translate(46 28) scale(0.6)"><path fill="#fff5d5" d="M-1 -2h2v1h1v2h-1v1h-2V1h-1v-2h1Z"/></g><g transform="translate(18 8) scale(0.65)"><path fill="#ffdc93" d="M-1 -2h2v1h1v2h-1v1h-2V1h-1v-2h1Z"/></g><g transform="translate(8 11) scale(1)"><path fill="#211c30" d="M7 28h23v3h2v3H6v-4h1Z"/><g>
+<path fill="#242027" d="M1 13V3h2V1h5v2h3v2h3V4h8v1h3V3h3V1h5v2h1v11h2v4h1v7h-2v3h-4v2H6v-2H2v-3H0V14h1Z"/>
+<path fill="#faf5eb" d="M3 15V4h2V3h2v2h3v2h4V6h8v1h4V5h3V3h3v12h2v4h1v5h-2v2h-4v2H8v-2H4v-2H2v-9Z"/>
+<path fill="#37333e" d="M2 15V4h2V2h3v2h3v2h3v2h-2v2H8v2H6v2H4v2H2zm16-9h5v1h3V5h3V3h3v12h2v4h1v2h-6v2h-6v-2h-2v-2h-2v-5h-2V9h1Z"/>
+<path fill="#605b68" d="M5 3h2v2H5zM21 7h4v1h-4zm-2 2h3v1h-3zm11-5h2v3h-2z"/>
+<path fill="#f5978d" d="M4 6h2v2h2v1H6v2H4zm25 1h2v5h-2v-2h-2V9h2Z"/>
+<path fill="#d5cbc4" d="M2 21h2v2h3v2h4v1h16v-1h3v-2h3v-1h2v2h-2v2h-4v2H8v-2H4v-2H2Z"/>
+<g class="eyesOpen"><path fill="#1e1920" d="M8 14h2v-1h4v2h1v5h-2v1h-3v-1H8zm14-1h5v1h1v6h-2v1h-3v-1h-2v-6h1z"/>
+<path fill="#b87643" d="M10 18h4v2h-4zm13 0h4v2h-4z"/>
+<path fill="#fff" d="M11 14h2v3h-2zm13 0h2v3h-2z"/></g>
+
+
+<path fill="#fff" d="M5 16h1v2H5zM16 8h1v2h-1z"/>
+<path fill="#feaa99" d="M5 21h5v2H5zm22-1h5v2h-5zm-11 0h4v2h-4z"/>
+<path fill="#392830" d="M17 21h2v2h-2zm-2 2h2v1h-2zm4 0h2v1h-2z"/>
+<path fill="#25202a" d="M0 19h5v1H0zm32-1h5v1h-5z"/>
+</g><path fill="#ce4824" d="M5 28h5v1h20v3h-3v1H10v-1H5v2H0v2h-6v-4h6v-2h5z"/><path fill="#ff8b3a" d="M5 28h6v1h19v2H9v-1H5zm-1 3v2h-5v2h-4v-3h5v-1z"/><path fill="#ffcf5a" d="M23 32h4v3h-4z"/></g><g transform="translate(33 3) scale(0.8)"><path fill="#dc740d" d="M6 0h3v3h2v2h4v4h-2v2h-2v4H8v-2H6v2H2v-5H0V5h4V3h2z"/><path fill="#ffb82e" d="M7 1h1v3h2v2h4v2h-2v2h-2v3H8v-1H5v1H3v-3h1V9H2V6h3V4h2z"/><path fill="#ffe57d" d="M6 5h2v3H3V7h3z"/></g>
+</svg>
